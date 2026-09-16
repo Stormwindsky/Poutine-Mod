@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cac",
+    "de "
+  ],
+  "key": {
+    "a": {
+      "item": "poutine_mod:cooked_fries"
+    },
+    "b": {
+      "item": "poutine_mod:cheese_curds"
+    },
+    "c": {
+      "item": "minecraft:paper"
+    },
+    "d": {
+      "item": "poutine_mod:brown_gravy_powder"
+    },
+    "e": {
+      "item": "poutine_mod:poutine_bowl"
+    }
+  },
+  "result": {
+    "item": "poutine_mod:poutine",
+    "count": 1
+  }
+}

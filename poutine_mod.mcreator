@@ -1,0 +1,131 @@
+{
+  "mod_elements": [
+    {
+      "name": "BrownGravyPowderVT",
+      "type": "villagertrade",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "brown_gravy_powder_vt",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "BrownGravyPowder",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "brown_gravy_powder",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/poutinemod/item/BrownGravyPowderItem.java",
+          "src/main/resources/assets/poutine_mod/models/item/brown_gravy_powder.json"
+        ]
+      }
+    },
+    {
+      "name": "FrenchFries",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "french_fries",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/poutine_mod/models/item/french_fries.json",
+          "src/main/java/net/mcreator/poutinemod/item/FrenchFriesItem.java"
+        ]
+      }
+    },
+    {
+      "name": "CookedFries",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cooked_fries",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/poutine_mod/models/item/cooked_fries.json",
+          "src/main/java/net/mcreator/poutinemod/item/CookedFriesItem.java"
+        ]
+      }
+    },
+    {
+      "name": "PoutineBowl",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poutine_bowl",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/poutine_mod/models/item/poutine_bowl.json",
+          "src/main/java/net/mcreator/poutinemod/item/PoutineBowlItem.java"
+        ]
+      }
+    },
+    {
+      "name": "PoutineCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poutine_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/poutine_mod/recipes/poutine_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "Poutine",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poutine",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/poutinemod/item/PoutineItem.java",
+          "src/main/resources/assets/poutine_mod/models/item/poutine.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.qc_mod.french_fries": "French Fries",
+      "item.qc_mod.brown_gravy_powder": "Brown Gravy Powder",
+      "item.poutine_mod.poutine_bowl": "Poutine Bowl",
+      "item.qc_mod.poutine_bowl": "Poutine Bowl",
+      "item.poutine_mod.poutine": "Poutine",
+      "item.qc_mod.poutine": "Poutine",
+      "item.poutine_mod.brown_gravy_powder": "Brown Gravy Powder",
+      "item.poutine_mod.french_fries": "French Fries",
+      "item.poutine_mod.cooked_fries": "Cooked Fries",
+      "item.qc_mod.cooked_fries": "Cooked Fries"
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "poutine_mod",
+    "modName": "Poutine Mod",
+    "version": "1.0.0",
+    "description": "A mod that adds poutine as a fast food option to games",
+    "author": "Stormwindsky",
+    "websiteURL": "https://mcreator.net",
+    "license": "MIT-0 (CC0 1.0 only for assets)",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "credits": "Made by Stormwindsky this mod is under license MIT-0 Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.mcreator.poutinemod"
+  },
+  "mcreatorVersion": 202400452410
+}
