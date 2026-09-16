@@ -6,7 +6,7 @@ component:
 1. CODE (Scripts & Logic):
    Covered by the MIT No Attribution (MIT-0) License.
 
-2. ASSETS (Sprites):
+2. ASSETS (Sprites & Icon / Logo):
    Covered by the Creative Commons Zero v1.0 Universal (CC0 1.0) License.
 
 -------------
