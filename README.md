@@ -6,6 +6,10 @@ If you don't know what a Poutine is, here's an article on Wikipedia
 
 https://en.wikipedia.org/wiki/Poutine
 
-This mod may be modified without crediting me
+This mod can be modified without crediting me
 
 because the code is licensed under the MIT-0 license and the assets are licensed under CC0 1.0
+
+You can visit the port of this mod (for Luanti)
+
+[here](https://github.com/Stormwindsky/poutine-mod-luanti-port)
