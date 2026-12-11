@@ -4,7 +4,8 @@ A mod that adds poutine as a fast food option to games
 
 If you don't know what a Poutine is, here's an article on Wikipedia
 
-https://en.wikipedia.org/wiki/Poutine
+[here](https://en.wikipedia.org/wiki/Poutine
+)
 
 This mod can be modified without crediting me
 
